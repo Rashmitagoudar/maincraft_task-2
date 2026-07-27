@@ -1,2 +1,43 @@
-# maincraft_task-2
-Mechanical-L-Bracket-Model
+# AutoCAD L-Bracket Design
+
+## Project Overview
+
+This project demonstrates the 3D modeling of a mechanical L-Bracket using AutoCAD 2027.
+
+The model was created using solid modeling techniques including:
+
+- BOX
+- RECTANGLE
+- EXTRUDE
+- PRESSPULL
+- UNION
+- SUBTRACT
+- CYLINDER
+
+
+
+## Dimensions
+
+- Base Plate : 120 × 60 × 8 mm
+- Vertical Plate : 80 mm Height
+- Thickness : 8 mm
+- Holes : 4 × Ø10 mm
+
+
+
+## Software Used
+
+- AutoCAD 2027
+
+
+
+## Features
+
+- 3D Solid Model
+- Four Ø10 mm Through Holes
+- Mechanical L-Bracket
+- Engineering Design
+
+## Author
+
+Rashmita Goudar
