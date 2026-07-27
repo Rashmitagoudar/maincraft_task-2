@@ -14,7 +14,8 @@ The model was created using solid modeling techniques including:
 - SUBTRACT
 - CYLINDER
 
-
+## Project image
+<img width="508" height="538" alt="Screenshot 2026-07-23 203742" src="https://github.com/user-attachments/assets/a0a9d520-b611-4803-9105-fefa33ed7d76" />
 
 ## Dimensions
 
